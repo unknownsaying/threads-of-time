@@ -65,8 +65,8 @@ Byref Y = r * SIN(theta) * SIN(phi)
 Byref Z = r * COS(theta)
 Redim X ^ 2 + Y ^ 2 = Z ^ 2
 End Function
-Module
-function Coordinate
+                            
+Module Coordinate
   Sub ARSCoordinate
       this.X = AffineCoordinate
       this.Y = RectangularCoordinate
