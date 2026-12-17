@@ -1,7 +1,7 @@
 Imports System.Math
-Declare Module X
-Declare Module Y
-Declare Module Z
+Declare Module X{}
+Declare Module Y{}
+Declare Module Z{}
 Module Triangle
     Sub Main()
         Dim Edge As Double = Edge
